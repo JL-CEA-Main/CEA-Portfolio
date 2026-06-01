@@ -1,0 +1,17 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: 'Cloudformation template for RDS Instance'
+
+Resources:
+  MyDB:
+    Type: 'AWS::RDS::DBInstance'
+    Properties:
+      DBInstanceIdentifier: 'MyNewRDS'
+      MasterUsername: 'admin'
+      MasterUserPassword: 'password'
+      DBInstanceClass: 'db.t4g.micro'
+      Engine: 'mySql'
+      EngineVersion: '8.4.8'
+      AllocatedStorage: '20'
+      BackupRetentionPeriod: 1
+
+  
